@@ -1,2 +1,16 @@
-# lar-encontro-com-jesus
-Sistema de gestão de cestas básicas, doações, estoque e assistência social do Lar Encontro com Jesus.
+# Lar Encontro com Jesus
+
+Site público do projeto de gestão de cestas básicas, doações, estoque e assistência social.
+
+**Fase:** beta interna, sem distribuição pública do aplicativo.
+
+- [Página inicial](index.html)
+- [Atualizações](atualizacoes.html)
+- [Privacidade](privacidade.html)
+- [Segurança](seguranca.html)
+- [Termos](termos.html)
+- [Suporte](suporte.html)
+
+Criação e desenvolvimento: Gabriel Botelho Lima e José Luiz Campelo Lima.
+
+Este repositório contém apenas o site e o manifesto desativado. Não contém código-fonte do aplicativo, banco, backup, credenciais ou chaves.
