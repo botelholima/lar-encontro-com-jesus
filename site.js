@@ -17,7 +17,7 @@
 /* Only public, signed stable releases. Set the same official public key as updates.py once. */
 (()=>{
  const panels=[...document.querySelectorAll('[data-download]')];if(!panels.length)return;
- const PUBLIC_KEY_B64=''; // public key only; never place the private key here.
+ const PUBLIC_KEY_B64='q8YH4/vX0yVpzOOrRvATh9VQPfj+hNSyg2OAsCZyp9g='; // public key only; never place the private key here.
  const setStatus=(message)=>panels.forEach(p=>p.querySelector('[data-download-status]').textContent=message);
  const canonical=(v)=>{if(Array.isArray(v))return '['+v.map(canonical).join(',')+']';if(v!==null&&typeof v==='object')return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k])).join(',')+'}';return JSON.stringify(v);};
  const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
