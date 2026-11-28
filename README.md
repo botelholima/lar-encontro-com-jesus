@@ -11,7 +11,7 @@ Site público do projeto de gestão de cestas básicas, doações, estoque e ass
 - [Termos](termos.html)
 - [Suporte](suporte.html)
 
-Criação e desenvolvimento: Gabriel Botelho Lima e José Luiz Campelo Lima.
+Criação e desenvolvimento: Gabriel Botelho Lima e José Luiz Campello Lima.
 
 Este repositório contém apenas o site e o manifesto desativado. Não contém código-fonte do aplicativo, banco, backup, credenciais ou chaves.
 

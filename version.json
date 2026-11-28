@@ -3,7 +3,7 @@
   "enabled": false,
   "channel": "beta",
   "status": "preparation",
-  "internal_build": "3.4.0-beta",
+  "internal_build": "3.4.1-beta",
   "version": null,
   "minimum_version": null,
   "release_sequence": null,
@@ -11,5 +11,6 @@
   "installer_url": null,
   "sha256": null,
   "signature": null,
-  "release_notes_url": "atualizacoes.html"
+  "release_notes_url": "atualizacoes.html",
+  "minimum_sequence": null
 }
