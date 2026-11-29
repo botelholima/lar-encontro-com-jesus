@@ -2,7 +2,9 @@
 
 Site público do projeto de gestão de cestas básicas, doações, estoque e assistência social.
 
-**Fase:** beta 3.5.2 em homologação, com pré-lançamento público para testes com dados fictícios.
+**Fase:** beta em homologação, com revisão de documentação 3.5.4 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
+
+A 3.5.4 reúne planejamento de arrecadação, cestas padrão, montagem antecipada do mês seguinte, controle de faltas e vagas, relatórios e impressão, backups automáticos locais e melhorias da revisão interna 3.5.3 (não publicada separadamente).
 
 - [Página inicial](index.html)
 - [Atualizações](atualizacoes.html)
