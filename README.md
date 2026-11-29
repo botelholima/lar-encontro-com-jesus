@@ -2,7 +2,7 @@
 
 Site público do projeto de gestão de cestas básicas, doações, estoque e assistência social.
 
-**Fase:** beta em homologação, com revisão de documentação 3.5.4 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
+**Fase:** beta em homologação, com revisão de documentação 3.5.5 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
 
 A 3.5.4 reúne planejamento de arrecadação, cestas padrão, montagem antecipada do mês seguinte, controle de faltas e vagas, relatórios e impressão, backups automáticos locais e melhorias da revisão interna 3.5.3 (não publicada separadamente).
 
@@ -31,3 +31,12 @@ O botão nas páginas Início e Atualizações consulta `version.json` no mesmo 
 4. A cada lançamento posterior, publique o novo instalador e o novo manifesto assinado; não é necessário alterar o HTML. O botão só libera manifestos assinados, com URL autorizada, política opcional e canal estável ou beta de sequência 352 em diante. Atualize o histórico quando necessário. Não substitua o manifesto por modelos desativados nem altere manualmente seu conteúdo assinado. Em navegadores sem suporte à verificação Ed25519, fica indisponível. O site verifica a assinatura do manifesto, não os bytes do instalador após o download; o SHA-256 é exibido para conferência.
 
 O site continua estático, sem backend. O aplicativo continua sendo exclusivamente para Windows. O menu móvel é retrátil, com tema preservado e fallback de navegação quando JavaScript está desativado.
+
+
+## Central de aprendizagem 3.5.5
+- `aprenda.html`: página inicial dos guias.
+- `guia-rapido.html`: roteiro de operação.
+- `manual.html`: manual completo e pesquisável, âncoras para ajuda contextual.
+- `guia/`: imagens redigidas e manuais PDF.
+- `guia.css` e `guia.js`: design e navegação.
+Publicar mantendo os arquivos nas pastas originais. Não substituir `version.json` pelo modelo.
