@@ -2,7 +2,7 @@
 
 Site público do projeto de gestão de cestas básicas, doações, estoque e assistência social.
 
-**Fase:** beta em homologação, com revisão de documentação 3.5.5 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
+**Fase:** beta em homologação, com revisão de documentação 3.5.6 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
 
 A 3.5.4 reúne planejamento de arrecadação, cestas padrão, montagem antecipada do mês seguinte, controle de faltas e vagas, relatórios e impressão, backups automáticos locais e melhorias da revisão interna 3.5.3 (não publicada separadamente).
 
@@ -40,3 +40,9 @@ O site continua estático, sem backend. O aplicativo continua sendo exclusivamen
 - `guia/`: imagens redigidas e manuais PDF.
 - `guia.css` e `guia.js`: design e navegação.
 Publicar mantendo os arquivos nas pastas originais. Não substituir `version.json` pelo modelo.
+
+A 3.5.6 refina o login, menu lateral, ícones, animações e configurações. O manual HTML acompanha a revisão; PDFs 3.5.5 e 3.5.4 são identificados como edições anteriores. A publicação do instalador e do manifesto assinado é independente.
+
+
+## 3.5.7 em homologação
+Novo portal admin.html. Configure somente a URL pública do Worker em admin-link.js após habilitar o Cloudflare Access. Não envie chaves, tokens, licenças, códigos de recuperação, o Worker ou version.json neste pacote. Os comunicados assinados são baixados pelo proprietário na central e publicados separadamente.
