@@ -2,12 +2,12 @@
   "schema_version": 1,
   "enabled": true,
   "channel": "beta",
-  "version": "3.5.5-beta",
-  "release_sequence": 355,
+  "version": "3.5.6-beta",
+  "release_sequence": 356,
   "minimum_sequence": 0,
   "mandatory": false,
-  "installer_url": "https://github.com/botelholima/lar-encontro-com-jesus/releases/download/v3.5.5-beta/Instalar_CestasLarQt_3_5_5_beta.exe",
+  "installer_url": "https://github.com/botelholima/lar-encontro-com-jesus/releases/download/v3.5.6-beta/Instalar_CestasLarQt_3_5_6_beta.exe",
   "release_notes_url": "atualizacoes.html",
-  "sha256": "182335c1a2f6f5986612e6b26f4c0ed3087622ae395dd19730e92b38830b5045",
-  "signature": "38RLbH07zd+3yCb+iRpsfKstNMFcvHuugaRq4ZndfAG3HR8uBuveR+PD9le7Ru/F74bJwMRn5bifZgirtAoIBQ=="
+  "sha256": "748616a49c6a6942ce4ca72051d36e4a8001415d5bad099b77332355f48c0256",
+  "signature": "1j0yMkOiF+Jf1NDGlV1oFe0A1eDkNYSkBFlYfjDNG7V8fzM1g7d7aj0++TQpF4ZBlqf8rxSv9QywYDSthhguDg=="
 }
