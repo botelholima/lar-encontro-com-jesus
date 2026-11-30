@@ -2,7 +2,7 @@
 
 Site público do projeto de gestão de cestas básicas, doações, estoque e assistência social.
 
-**Fase:** beta em homologação, com revisão de documentação 3.5.6 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
+**Fase:** beta em homologação, com revisão de documentação 3.5.8 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
 
 A 3.5.4 reúne planejamento de arrecadação, cestas padrão, montagem antecipada do mês seguinte, controle de faltas e vagas, relatórios e impressão, backups automáticos locais e melhorias da revisão interna 3.5.3 (não publicada separadamente).
 
@@ -44,5 +44,8 @@ Publicar mantendo os arquivos nas pastas originais. Não substituir `version.jso
 A 3.5.6 refina o login, menu lateral, ícones, animações e configurações. O manual HTML acompanha a revisão; PDFs 3.5.5 e 3.5.4 são identificados como edições anteriores. A publicação do instalador e do manifesto assinado é independente.
 
 
-## 3.5.7 em homologação
-Novo portal admin.html. Configure somente a URL pública do Worker em admin-link.js após habilitar o Cloudflare Access. Não envie chaves, tokens, licenças, códigos de recuperação, o Worker ou version.json neste pacote. Os comunicados assinados são baixados pelo proprietário na central e publicados separadamente.
+## Licenciamento institucional desde a 3.5.7
+Novo portal admin.html. A URL pública do Worker protegido pelo Cloudflare Access está configurada em admin-link.js. Não envie chaves, tokens, licenças, códigos de recuperação ou o Worker. O pacote de atualização do site não inclui version.json. Os comunicados assinados são baixados pelo proprietário na central e publicados separadamente.
+
+## 3.5.8 Beta
+Recuperação de acesso guiada, atalhos da central, edição de produtos conforme vínculos, edição e remoção de itens pendentes e datas de entrega por competência. Manual HTML e guia rápido revisados; PDFs anteriores mantidos. Publique a release `v3.5.8-beta` com `Instalar_CestasLarQt_3_5_8_beta.exe` e somente então o manifesto assinado da sequência 358. Preserve os comunicados `licencas-restricoes.json` e `politica-admin.json` já publicados.
