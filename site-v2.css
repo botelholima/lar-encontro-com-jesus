@@ -19,3 +19,26 @@
 @media(min-width:961px){.guide-toc{height:calc(100dvh - var(--top-height) - var(--reading-height) - 26px);overflow:hidden}.guide-toc #guide-toc{height:100%;display:flex;flex-direction:column;min-height:0}.guide-toc #guide-nav{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:5px}.guide-toc #guide-search,.guide-toc #guide-count,.guide-toc #guide-clear,.guide-toc .toc-title{flex:none}}
 @media print{.manual-chapter .guide-demo{break-inside:auto}.manual-chapter .demo-window{break-inside:auto}.manual-chapter .demo-top{break-after:avoid}.manual-chapter .demo-body{display:block;padding:6px}.manual-chapter .demo-step{margin-bottom:4px}.manual-chapter .guide-demo .demo-control{padding:5px 8px}.manual-chapter .guide-demo .demo-control small{font-size:9pt}.manual-chapter .steps li{padding-block:6px}.manual-chapter .guide-note{padding:10px;margin-block:12px}.manual-chapter .guide-note h3{margin-top:4px}.manual-chapter .table-wrap{break-inside:auto}}
 @media(max-width:960px){.top:not(.js-nav) .top-inner{flex-wrap:wrap}.top:not(.js-nav) .main-nav{display:flex;flex-wrap:wrap;order:3;width:100%}.top:not(.js-nav) .main-nav>a,.top:not(.js-nav) .institutional-menu summary{white-space:normal}}
+
+/* Site 2.0.1: independently scrollable index, without the details content wrapper. */
+@media screen {
+ .guide-toc #guide-toc{display:flex;flex-direction:column;min-height:0;height:100%;gap:0}
+ .guide-toc .toc-title{font-size:1rem;margin:0 0 12px;line-height:1.3;flex:none}
+ .guide-toc #guide-count{margin:0;flex:none;font-size:.78rem}
+ .guide-toc #guide-count:empty{display:none}
+ .guide-toc #guide-nav{display:block;flex:1 1 0;min-height:0;min-width:0;max-height:none;overflow-x:hidden;overflow-y:scroll;overscroll-behavior-y:contain;scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:var(--blue) var(--bg);padding-right:8px;padding-bottom:8px;touch-action:pan-y}
+ .guide-toc #guide-nav::-webkit-scrollbar{width:10px}
+ .guide-toc #guide-nav::-webkit-scrollbar-track{background:var(--bg);border-radius:10px}
+ .guide-toc #guide-nav::-webkit-scrollbar-thumb{background:var(--blue);border:2px solid var(--bg);border-radius:10px}
+ .guide-toc #guide-nav:focus-visible,.toc-current:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+ .guide-toc #guide-search,.guide-toc #guide-clear,.guide-toc label,.toc-actions{flex:none}
+ .toc-actions{display:flex;justify-content:flex-start;padding:3px 0 6px}
+ .toc-current{border:0;background:transparent;color:var(--blue);font:inherit;font-size:.78rem;font-weight:650;padding:4px 2px;cursor:pointer;text-align:left}
+ .toc-current:hover{text-decoration:underline}
+}
+@media screen and (max-width:960px){
+ .guide-toc:not(.mobile-hidden){height:calc(100dvh - var(--top-height) - var(--reading-height) - 18px);max-height:calc(100dvh - var(--top-height) - var(--reading-height) - 18px);overflow:hidden}
+ .guide-toc:not(.mobile-hidden) #guide-nav{max-height:none;overflow-y:scroll}
+}
+/* On exceptionally short viewports keep even the search controls reachable. */
+@media screen and (max-height:440px){.guide-toc:not(.mobile-hidden),.guide-toc{overflow-y:auto}.guide-toc #guide-toc{min-height:290px}}
