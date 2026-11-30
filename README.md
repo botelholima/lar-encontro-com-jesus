@@ -1,51 +1,35 @@
-# Lar Encontro com Jesus
+# Lar Encontro com Jesus — site 2.0
 
-Site público do projeto de gestão de cestas básicas, doações, estoque e assistência social.
+Site público e central de aprendizagem do Sistema Cestas Lar. Documentação atual: **3.5.8 Beta**. A versão realmente disponível para download é determinada pelo manifesto assinado, não pelo texto do site. A beta é destinada à homologação com dados fictícios.
 
-**Fase:** beta em homologação, com revisão de documentação 3.5.8 e pré-lançamentos para testes com dados fictícios. A versão efetivamente disponível é definida pelo manifesto assinado.
+Desenvolvimento: Gabriel Botelho Lima e José Luiz Campello Lima.
 
-A 3.5.4 reúne planejamento de arrecadação, cestas padrão, montagem antecipada do mês seguinte, controle de faltas e vagas, relatórios e impressão, backups automáticos locais e melhorias da revisão interna 3.5.3 (não publicada separadamente).
+## Páginas
 
-- [Página inicial](index.html)
+- [Início](index.html)
+- [Aprenda a usar](aprenda.html), [Guia rápido](guia-rapido.html) e [Manual completo](manual.html)
 - [Atualizações](atualizacoes.html)
-- [Privacidade](privacidade.html)
-- [Segurança](seguranca.html)
-- [Termos](termos.html)
-- [Suporte](suporte.html)
+- [Segurança](seguranca.html), [Privacidade](privacidade.html) e [Termos](termos.html)
+- [Suporte](suporte.html) e [Administração](admin.html)
 
-Criação e desenvolvimento: Gabriel Botelho Lima e José Luiz Campello Lima.
+## Publicação do site 2.0
 
-Este repositório contém o site, o manifesto assinado e instaladores no GitHub Releases. Não publique código-fonte de teste, bancos, backups, credenciais nem chaves privadas. A chave pública é incorporada ao JavaScript.
+Extraia o pacote de atualização e copie o seu conteúdo à raiz de `main`, mantendo a subpasta `guia/`. GitHub Pages: `main` / `(root)`. O pacote não é uma nova versão do executável. Não substitua nem apague `version.json`, `politica-admin.json`, `licencas-restricoes.json`, `site.js`, `admin-link.js`, as imagens institucionais, os PDFs históricos ou outros arquivos que não estejam no pacote. O site 2.0 usa `site-v2.css`, `site-v2.js` e `guia.js` junto com os estilos e scripts existentes.
 
+## Documentação
 
-## Publicação
-Todos os arquivos do site (HTML, CSS, JavaScript, imagens, favicon e version.json) devem ficar diretamente na raiz da branch main. GitHub Pages: main / (root).
+O manual mantém os 27 capítulos e as âncoras da ajuda contextual do aplicativo. A navegação acompanha a rolagem, pesquisa por termos sem acentuação e dispõe de índice móvel. Tema, tamanho do texto, contraste, movimento e última posição de leitura são armazenados localmente no navegador. Os PDFs da 3.5.8 foram gerados a partir do HTML atualizado. Edições anteriores permanecem acessíveis como histórico, não como instruções atuais.
 
-## Download e navegação móvel
+Os mapas de cliques são ilustrações didáticas. Não são fotografias do aplicativo. Para incluir capturas reais novas, utilize somente dados fictícios, confira os arquivos quanto a senhas, licenças e informações pessoais e publique `guia/capturas/index.json` com `version: "3.5.8-beta"` e a lista `captures` dos identificadores correspondentes aos elementos `data-capture` do manual. As capturas antigas não são carregadas pela documentação atual.
 
-O botão nas páginas Início e Atualizações consulta `version.json` no mesmo site, sem enviar dados pessoais do aplicativo. O download permite versões beta assinadas a partir da sequência 352 e versões estáveis assinadas. As betas destinam-se apenas a testes com dados fictícios. Para publicar uma nova versão:
+## Atualizações do aplicativo (independentes do site)
 
-1. Valide e publique o instalador `.exe` no GitHub Releases deste repositório. Não publique a beta com senha administrativa compartilhada, código de teste, bancos, backups ou chaves privadas.
-2. Configure `PUBLIC_KEY_B64` em `site.js` com a mesma chave **pública** Ed25519 fixada em `updates.py`. Isto é necessário uma vez, ou ao trocar a chave. Nunca publique a chave privada.
-3. Gere e assine o manifesto com `preparar_release.py`, usando `enabled: true`, `channel: beta` (versão x.y.z-beta) ou `channel: stable` (versão x.y.z), `mandatory: false`, versão correspondente, sequência válida, URL direta do instalador e SHA-256. Publique `version.json` somente após a homologação.
-4. A cada lançamento posterior, publique o novo instalador e o novo manifesto assinado; não é necessário alterar o HTML. O botão só libera manifestos assinados, com URL autorizada, política opcional e canal estável ou beta de sequência 352 em diante. Atualize o histórico quando necessário. Não substitua o manifesto por modelos desativados nem altere manualmente seu conteúdo assinado. Em navegadores sem suporte à verificação Ed25519, fica indisponível. O site verifica a assinatura do manifesto, não os bytes do instalador após o download; o SHA-256 é exibido para conferência.
+O download em Início e Atualizações é controlado por `site.js`, que verifica Ed25519 no manifesto e exibe o SHA-256. O hash exibido permite conferir o instalador; o site não verifica automaticamente os bytes baixados. O manifesto só aceita canais e URLs autorizados, versões opcionais e sequências válidas. Nunca publique uma chave privada. A chave pública oficial já está incorporada no script existente.
 
-O site continua estático, sem backend. O aplicativo continua sendo exclusivamente para Windows. O menu móvel é retrátil, com tema preservado e fallback de navegação quando JavaScript está desativado.
+Para um novo lançamento, homologue o instalador, publique-o em GitHub Releases, assine o manifesto com a chave privada mantida fora do repositório e só então publique `version.json`. Não edite manualmente os campos assinados. O site 2.0 não exige nenhum desses passos.
 
+## Licenciamento institucional
 
-## Central de aprendizagem 3.5.5
-- `aprenda.html`: página inicial dos guias.
-- `guia-rapido.html`: roteiro de operação.
-- `manual.html`: manual completo e pesquisável, âncoras para ajuda contextual.
-- `guia/`: imagens redigidas e manuais PDF.
-- `guia.css` e `guia.js`: design e navegação.
-Publicar mantendo os arquivos nas pastas originais. Não substituir `version.json` pelo modelo.
+A central protegida por Cloudflare Access está vinculada por `admin-link.js`. A publicação de comunicados de licença e política administrativa é independente da atualização do site. Apenas os JSONs assinados devem ser publicados quando necessário. Nunca publique códigos de recuperação, licenças individuais, chaves privadas, tokens, dados de famílias, bancos, backups ou o código administrativo do Worker.
 
-A 3.5.6 refina o login, menu lateral, ícones, animações e configurações. O manual HTML acompanha a revisão; PDFs 3.5.5 e 3.5.4 são identificados como edições anteriores. A publicação do instalador e do manifesto assinado é independente.
-
-
-## Licenciamento institucional desde a 3.5.7
-Novo portal admin.html. A URL pública do Worker protegido pelo Cloudflare Access está configurada em admin-link.js. Não envie chaves, tokens, licenças, códigos de recuperação ou o Worker. O pacote de atualização do site não inclui version.json. Os comunicados assinados são baixados pelo proprietário na central e publicados separadamente.
-
-## 3.5.8 Beta
-Recuperação de acesso guiada, atalhos da central, edição de produtos conforme vínculos, edição e remoção de itens pendentes e datas de entrega por competência. Manual HTML e guia rápido revisados; PDFs anteriores mantidos. Publique a release `v3.5.8-beta` com `Instalar_CestasLarQt_3_5_8_beta.exe` e somente então o manifesto assinado da sequência 358. Preserve os comunicados `licencas-restricoes.json` e `politica-admin.json` já publicados.
+A homologação integral do MFA, dos mecanismos de emergência e da interface Windows ainda deve ser concluída antes do uso com dados reais. Consulte as páginas institucionais, de natureza preliminar.
