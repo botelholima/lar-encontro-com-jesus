@@ -4,6 +4,12 @@ Site público e central de aprendizagem do Sistema Cestas Lar. Documentação at
 
 Desenvolvimento: Gabriel Botelho Lima e José Luiz Campello Lima.
 
+Site oficial: https://cestaslar.botelholabs.com.br/
+
+Portfólio: https://botelholabs.com.br/
+
+O domínio personalizado é definido pelo CNAME existente. Preserve-o e confirme HTTPS no GitHub Pages.
+
 ## Páginas
 
 - [Início](index.html)
@@ -33,3 +39,10 @@ Para um novo lançamento, homologue o instalador, publique-o em GitHub Releases,
 A central protegida por Cloudflare Access está vinculada por `admin-link.js`. A publicação de comunicados de licença e política administrativa é independente da atualização do site. Apenas os JSONs assinados devem ser publicados quando necessário. Nunca publique códigos de recuperação, licenças individuais, chaves privadas, tokens, dados de famílias, bancos, backups ou o código administrativo do Worker.
 
 A homologação integral do MFA, dos mecanismos de emergência e da interface Windows ainda deve ser concluída antes do uso com dados reais. Consulte as páginas institucionais, de natureza preliminar.
+
+## Integração Botelho Labs — pacote complementar
+
+Este pacote atualiza somente páginas HTML e este README, adicionando o vínculo de portfólio, URLs canônicas e corrigindo o endereço antigo do manual. Preserve os créditos dos dois desenvolvedores, a instituição, o CNAME já presente, os PDFs, as imagens e todos os JSONs assinados. Não contém manifesto de nova versão nem instalador. Antes da publicação, compare com o commit mais recente para preservar alterações posteriores. Confirme HTTPS, navegação, ajuda e download após publicar.
+
+## Identidade visual — dezembro de 2026
+`icone.png` e `favicon.ico` usam a arte modernizada do Sistema Cestas Lar aprovada no portfólio Botelho Labs. Este pacote não muda a versão anunciada pelo manifesto assinado.
